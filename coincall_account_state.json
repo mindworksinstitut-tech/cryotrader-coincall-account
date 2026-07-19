@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "generated_at_utc": "2026-07-19T10:59:27Z",
+  "since_berlin": "2026-06-29 19:00 CEST",
+  "auth": {
+    "ok": true,
+    "environment": "production",
+    "user_id": "9926602796",
+    "error": null,
+    "open_option_positions": 0,
+    "margin_utilization": 0.0,
+    "equity_usd": 450272.65615879
+  },
+  "margin": {
+    "currency": "USD",
+    "margin_balance": 450272.65615879,
+    "equity": 450272.65615879,
+    "initial_margin": 0.0,
+    "maintenance_margin": 0.0,
+    "available_funds": 450272.65615879,
+    "margin_model": "coincall_usd",
+    "portfolio_margining_enabled": false,
+    "utilization": 0.0
+  },
+  "exchange_positions": [],
+  "pending_orders": [],
+  "trades": [],
+  "book_mtm": {
+    "positions": [],
+    "open_count": 0,
+    "quoted_count": 0,
+    "total_unrealized_usd": 0.0
+  },
+  "portfolio": {
+    "realized_usd": 0.0,
+    "realized_close_count": 0,
+    "unrealized_usd": 0.0,
+    "total_usd": 0.0,
+    "open_count": 0,
+    "open_quoted_count": 0
+  },
+  "warnings": [],
+  "errors": [],
+  "tp_monitor": {
+    "enabled": true,
+    "tp_mult": 1.0,
+    "leg": "A",
+    "generated_at_utc": "2026-07-19T10:59:31Z",
+    "legs": [],
+    "open_count": 0,
+    "triggered_count": 0,
+    "reason": null
+  },
+  "delta_budget": {
+    "futures_btc": 0.0,
+    "options_btc": 0.0,
+    "total_btc": 0.0,
+    "limit_btc": 2.5,
+    "headroom_long_btc": 2.5,
+    "headroom_short_btc": 2.5,
+    "equity_usd": 450272.65615879,
+    "tier_equity_usd": 500000.0,
+    "base_limit_btc": 2.5,
+    "base_equity_usd": 500000.0,
+    "scale_enabled": true,
+    "enforce": true,
+    "options_exchange_btc": 0.0,
+    "utilization_pct": 0.0
+  },
+  "kpis": {
+    "equity_usd": 450272.65615879,
+    "margin_utilization": 0.0,
+    "available_usd": 450272.65615879,
+    "open_legs_exchange": 0,
+    "open_legs_book": 0,
+    "pending_orders": 0,
+    "trades_shown": 0,
+    "exchange_unrealized_usd": 0,
+    "book_unrealized_usd": 0.0,
+    "journal_realized_usd": 0.0,
+    "tp_open_legs": 0,
+    "tp_triggered": 0,
+    "delta_total_btc": 0.0,
+    "delta_futures_btc": 0.0,
+    "delta_options_btc": 0.0,
+    "delta_limit_btc": 2.5,
+    "delta_headroom_long_btc": 2.5,
+    "delta_headroom_short_btc": 2.5,
+    "delta_utilization_pct": 0.0,
+    "delta_enforce": true
+  }
+}

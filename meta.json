@@ -1,0 +1,8 @@
+{
+  "source_html": "/home/runner/work/PythonProjects/PythonProjects/Coincall/Reports/CryoTrader_v3/coincall_account_dashboard.html",
+  "source_state": "/home/runner/work/PythonProjects/PythonProjects/Coincall/Reports/CryoTrader_v3/coincall_account_state.json",
+  "pages": [
+    "index.html",
+    "coincall_account_dashboard.html"
+  ]
+}
