@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generated_at_utc": "2026-07-28T07:15:06Z",
+  "generated_at_utc": "2026-07-31T07:36:02Z",
   "since_berlin": "2026-06-29 19:00 CEST",
   "auth": {
     "ok": true,
     "environment": "production",
     "user_id": "9926602796",
     "error": null,
-    "open_option_positions": 4,
-    "margin_utilization": 0.004293812615375581,
-    "equity_usd": 449507.96521454
+    "open_option_positions": 7,
+    "margin_utilization": 0.0004904821840437257,
+    "equity_usd": 447593.65543118
   },
   "margin": {
     "currency": "USD",
-    "margin_balance": 449508.49404478,
-    "equity": 449508.49404478,
-    "initial_margin": 1931.49179705,
-    "maintenance_margin": 1609.57649754,
-    "available_funds": 447577.00224773,
+    "margin_balance": 447593.65543118,
+    "equity": 447593.65543118,
+    "initial_margin": 219.53671368,
+    "maintenance_margin": 182.9472614,
+    "available_funds": 447374.1187175,
     "margin_model": "coincall_usd",
     "portfolio_margining_enabled": false,
-    "utilization": 0.004296897216935761
+    "utilization": 0.0004904821840437257
   },
   "exchange_positions": [
     {
@@ -30,9 +30,9 @@
       "direction": "buy",
       "initial_margin": 0.0,
       "average_price": 1670.0,
-      "mark_price_usd": 1264.2460724,
-      "unrealized_pnl_usd": -308.0915840267,
-      "delta": 0.43458359999999996,
+      "mark_price_usd": 935.3091203,
+      "unrealized_pnl_usd": -530.5214874645,
+      "delta": 0.7299927,
       "strategy": "CONVEXITYLONG"
     },
     {
@@ -42,9 +42,9 @@
       "direction": "buy",
       "initial_margin": 0.0,
       "average_price": 1773.0,
-      "mark_price_usd": 1828.46619426,
-      "unrealized_pnl_usd": -186.88,
-      "delta": -0.5337979,
+      "mark_price_usd": 1066.74362148,
+      "unrealized_pnl_usd": -521.8490730981,
+      "delta": -0.73,
       "strategy": "CONVEXITYLONG"
     },
     {
@@ -54,9 +54,9 @@
       "direction": "buy",
       "initial_margin": 0.0,
       "average_price": 1398.58657244,
-      "mark_price_usd": 518.82826051,
-      "unrealized_pnl_usd": -808.7522549834,
-      "delta": 0.3141047,
+      "mark_price_usd": 0.00067396,
+      "unrealized_pnl_usd": -1272.7127832601,
+      "delta": 1.8200000000000002e-05,
       "strategy": "CONVEXITYLONG"
     },
     {
@@ -66,14 +66,95 @@
       "direction": "buy",
       "initial_margin": 0.0,
       "average_price": 1360.0,
-      "mark_price_usd": 2638.19613535,
-      "unrealized_pnl_usd": 747.11,
-      "delta": -0.7730723,
+      "mark_price_usd": 2067.76986922,
+      "unrealized_pnl_usd": 637.2747327492,
+      "delta": -0.91,
       "strategy": "CONVEXITYLONG"
+    },
+    {
+      "instrument_name": "BTCUSD-7AUG26-63000-C",
+      "symbol": "BTCUSD-7AUG26-63000-C",
+      "size": 0.11,
+      "direction": "buy",
+      "initial_margin": 0.0,
+      "average_price": 2185.0,
+      "mark_price_usd": 1755.14743205,
+      "unrealized_pnl_usd": -45.9805019245,
+      "delta": 0.07014480000000001,
+      "strategy": "CONVEXITYLONG"
+    },
+    {
+      "instrument_name": "BTCUSD-7AUG26-65000-P",
+      "symbol": "BTCUSD-7AUG26-65000-P",
+      "size": 0.11,
+      "direction": "buy",
+      "initial_margin": 0.0,
+      "average_price": 1867.0,
+      "mark_price_usd": 1720.1033889,
+      "unrealized_pnl_usd": -16.9492638667,
+      "delta": -0.06929779999999999,
+      "strategy": "CONVEXITYLONG"
+    },
+    {
+      "instrument_name": "BTCUSD-7AUG26-64000-C",
+      "symbol": "BTCUSD-7AUG26-64000-C",
+      "size": 0.14,
+      "direction": "buy",
+      "initial_margin": 0.0,
+      "average_price": 1600.0,
+      "mark_price_usd": 1159.3440099,
+      "unrealized_pnl_usd": -60.6865457604,
+      "delta": 0.0710038,
+      "strategy": "\u2014"
     }
   ],
   "pending_orders": [],
   "trades": [
+    {
+      "trade_id": "2082765710068707328",
+      "order_id": "2082765281050157056",
+      "instrument": "BTCUSD-7AUG26-64000-C",
+      "side": "buy",
+      "qty": 0.14,
+      "price_usd": 1600.0,
+      "fee_usd": 0.90450875,
+      "mark_price_usd": 1561.73907585,
+      "index_price_usd": 64607.7675,
+      "timestamp_ms": 1785405015833,
+      "reduce_only": false,
+      "is_taker": false,
+      "strategy": "\u2014"
+    },
+    {
+      "trade_id": "2082483287942656000",
+      "order_id": "2082483188541874176",
+      "instrument": "BTCUSD-7AUG26-65000-P",
+      "side": "buy",
+      "qty": 0.11,
+      "price_usd": 1867.0,
+      "fee_usd": 0.70564986,
+      "mark_price_usd": 1909.38768124,
+      "index_price_usd": 64149.98717392,
+      "timestamp_ms": 1785337681153,
+      "reduce_only": false,
+      "is_taker": false,
+      "strategy": "CONVEXITYLONG"
+    },
+    {
+      "trade_id": "2082482662433517568",
+      "order_id": "2082482622843457536",
+      "instrument": "BTCUSD-7AUG26-63000-C",
+      "side": "buy",
+      "qty": 0.11,
+      "price_usd": 2185.0,
+      "fee_usd": 0.70516376,
+      "mark_price_usd": 2112.95667871,
+      "index_price_usd": 64105.79652174,
+      "timestamp_ms": 1785337531968,
+      "reduce_only": false,
+      "is_taker": false,
+      "strategy": "CONVEXITYLONG"
+    },
     {
       "trade_id": "2082001825036398592",
       "order_id": "2082001823979409408",
@@ -102,7 +183,7 @@
       "timestamp_ms": 1785222889991,
       "reduce_only": false,
       "is_taker": false,
-      "strategy": "CONVEXITYLONG"
+      "strategy": "\u2014"
     },
     {
       "trade_id": "2082001814139596800",
@@ -237,7 +318,7 @@
       "timestamp_ms": 1785143458350,
       "reduce_only": false,
       "is_taker": true,
-      "strategy": "CONVEXITYLONG"
+      "strategy": "\u2014"
     },
     {
       "trade_id": "2081667620909772800",
@@ -318,7 +399,7 @@
   "book_mtm": {
     "positions": [
       {
-        "signal_id": "reconcile-0103575b-d526-4775-b58f-cfd7c65e749c",
+        "signal_id": "reconcile-c215cc53-2559-4b2e-9faf-a078df19a9b1",
         "strategy": "CONVEXITYLONG",
         "direction": "CALL",
         "instrument": "BTCUSD-31JUL26-63000-C",
@@ -330,7 +411,7 @@
         "note": "entry_price_missing"
       },
       {
-        "signal_id": "reconcile-0094a6d6-e76c-4b59-b0b1-c2b33d2188dd",
+        "signal_id": "reconcile-e86aa44a-ca26-4d53-83c7-7d8f3120a2f6",
         "strategy": "CONVEXITYLONG",
         "direction": "PUT",
         "instrument": "BTCUSD-31JUL26-65000-P",
@@ -342,7 +423,7 @@
         "note": "entry_price_missing"
       },
       {
-        "signal_id": "reconcile-00b7d040-c0d9-4fe7-9550-60c7970e31a0",
+        "signal_id": "reconcile-8ee87778-1893-4cdc-9b93-ea3579b4e6f8",
         "strategy": "CONVEXITYLONG",
         "direction": "CALL",
         "instrument": "BTCUSD-31JUL26-64500-C",
@@ -354,7 +435,7 @@
         "note": "entry_price_missing"
       },
       {
-        "signal_id": "reconcile-0dddda69-7f08-4fc2-ae1c-19dc8948c145",
+        "signal_id": "reconcile-28f8b31c-4382-4f8e-b040-e7ec542ac779",
         "strategy": "CONVEXITYLONG",
         "direction": "PUT",
         "instrument": "BTCUSD-31JUL26-66000-P",
@@ -364,9 +445,33 @@
         "unrealized_usd": null,
         "mark_source": null,
         "note": "entry_price_missing"
+      },
+      {
+        "signal_id": "reconcile-7313e274-6744-4ae8-ac77-f0c365381950",
+        "strategy": "CONVEXITYLONG",
+        "direction": "CALL",
+        "instrument": "BTCUSD-7AUG26-63000-C",
+        "qty_contracts": 0.11,
+        "entry_usd_per_contract": null,
+        "mark_usd_per_contract": null,
+        "unrealized_usd": null,
+        "mark_source": null,
+        "note": "entry_price_missing"
+      },
+      {
+        "signal_id": "reconcile-8f0c914e-28de-4608-a11c-3b514df76ec0",
+        "strategy": "CONVEXITYLONG",
+        "direction": "PUT",
+        "instrument": "BTCUSD-7AUG26-65000-P",
+        "qty_contracts": 0.11,
+        "entry_usd_per_contract": null,
+        "mark_usd_per_contract": null,
+        "unrealized_usd": null,
+        "mark_source": null,
+        "note": "entry_price_missing"
       }
     ],
-    "open_count": 4,
+    "open_count": 6,
     "quoted_count": 0,
     "total_unrealized_usd": 0.0
   },
@@ -375,33 +480,43 @@
     "realized_close_count": 0,
     "unrealized_usd": 0.0,
     "total_usd": 0.0,
-    "open_count": 4,
+    "open_count": 6,
     "open_quoted_count": 0
   },
-  "warnings": [],
+  "warnings": [
+    "leg_count_mismatch exchange=7 book=6",
+    "exchange_only:BTCUSD-7AUG26-64000-C size=0.14"
+  ],
   "errors": [],
   "tp_monitor": {
     "enabled": true,
     "tp_mult": 1.0,
     "leg": "A",
-    "generated_at_utc": "2026-07-28T07:15:11Z",
+    "generated_at_utc": "2026-07-31T07:36:08Z",
     "legs": [
       {
-        "open_signal_id": "reconcile-0094a6d6-e76c-4b59-b0b1-c2b33d2188dd",
+        "open_signal_id": "reconcile-e86aa44a-ca26-4d53-83c7-7d8f3120a2f6",
         "instrument": "BTCUSD-31JUL26-65000-P",
         "qty_contracts": 0.73,
         "status": "skipped",
         "reason": "missing_avg_price_usd"
       },
       {
-        "open_signal_id": "reconcile-0dddda69-7f08-4fc2-ae1c-19dc8948c145",
+        "open_signal_id": "reconcile-28f8b31c-4382-4f8e-b040-e7ec542ac779",
         "instrument": "BTCUSD-31JUL26-66000-P",
         "qty_contracts": 0.91,
         "status": "skipped",
         "reason": "missing_avg_price_usd"
+      },
+      {
+        "open_signal_id": "reconcile-8f0c914e-28de-4608-a11c-3b514df76ec0",
+        "instrument": "BTCUSD-7AUG26-65000-P",
+        "qty_contracts": 0.11,
+        "status": "skipped",
+        "reason": "missing_avg_price_usd"
       }
     ],
-    "open_count": 2,
+    "open_count": 3,
     "triggered_count": 0,
     "reason": null
   },
@@ -412,27 +527,27 @@
     "limit_btc": 2.5,
     "headroom_long_btc": 2.5,
     "headroom_short_btc": 2.5,
-    "equity_usd": 449509.2780517,
+    "equity_usd": 447593.90815037,
     "tier_equity_usd": 500000.0,
     "base_limit_btc": 2.5,
     "base_equity_usd": 500000.0,
     "scale_enabled": true,
     "enforce": true,
-    "options_exchange_btc": -0.558182,
+    "options_exchange_btc": -0.838138,
     "utilization_pct": 0.0
   },
   "kpis": {
-    "equity_usd": 449507.96521454,
-    "margin_utilization": 0.004293812615375581,
-    "available_usd": 447577.00224773,
-    "open_legs_exchange": 4,
-    "open_legs_book": 4,
+    "equity_usd": 447593.65543118,
+    "margin_utilization": 0.0004904821840437257,
+    "available_usd": 447374.1187175,
+    "open_legs_exchange": 7,
+    "open_legs_book": 6,
     "pending_orders": 0,
-    "trades_shown": 16,
-    "exchange_unrealized_usd": -556.61,
+    "trades_shown": 19,
+    "exchange_unrealized_usd": -1811.42,
     "book_unrealized_usd": 0.0,
     "journal_realized_usd": 0.0,
-    "tp_open_legs": 2,
+    "tp_open_legs": 3,
     "tp_triggered": 0,
     "delta_total_btc": 0.0,
     "delta_futures_btc": 0.0,
