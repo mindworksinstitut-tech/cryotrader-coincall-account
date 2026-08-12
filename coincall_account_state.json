@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at_utc": "2026-08-12T09:03:46Z",
+  "generated_at_utc": "2026-08-12T09:05:40Z",
   "since_berlin": "2026-06-29 19:00 CEST",
   "auth": {
     "ok": true,
@@ -8,19 +8,19 @@
     "user_id": "9926602796",
     "error": null,
     "open_option_positions": 9,
-    "margin_utilization": 0.0011161031651362526,
-    "equity_usd": 446040.47098032
+    "margin_utilization": 0.0011157726442110774,
+    "equity_usd": 446040.38318388
   },
   "margin": {
     "currency": "USD",
-    "margin_balance": 446040.5100476,
-    "equity": 446040.5100476,
-    "initial_margin": 497.74345374,
-    "maintenance_margin": 414.78621145,
-    "available_funds": 445542.76659386,
+    "margin_balance": 446040.3803481,
+    "equity": 446040.3803481,
+    "initial_margin": 497.67707652,
+    "maintenance_margin": 414.7308971,
+    "available_funds": 445542.70327158,
     "margin_model": "coincall_usd",
     "portfolio_margining_enabled": false,
-    "utilization": 0.001115915354161178
+    "utilization": 0.0011157668642726958
   },
   "exchange_positions": [
     {
@@ -30,9 +30,9 @@
       "direction": "buy",
       "initial_margin": 0.0,
       "average_price": 1630.0,
-      "mark_price_usd": 976.10195435,
-      "unrealized_pnl_usd": -93.8565940074,
-      "delta": 0.10148180000000001,
+      "mark_price_usd": 978.28753696,
+      "unrealized_pnl_usd": -90.9423888128,
+      "delta": 0.10158260000000001,
       "strategy": "CONVEXITYLONG"
     },
     {
@@ -42,9 +42,9 @@
       "direction": "buy",
       "initial_margin": 0.0,
       "average_price": 1466.0,
-      "mark_price_usd": 616.75909696,
-      "unrealized_pnl_usd": -117.0307578272,
-      "delta": -0.08071980000000001,
+      "mark_price_usd": 614.69914009,
+      "unrealized_pnl_usd": -119.395817478,
+      "delta": -0.08060500000000001,
       "strategy": "CONVEXITYLONG"
     },
     {
@@ -54,9 +54,9 @@
       "direction": "buy",
       "initial_margin": 0.0,
       "average_price": 1640.0,
-      "mark_price_usd": 370.82711661,
-      "unrealized_pnl_usd": -191.8170386535,
-      "delta": 0.06351599999999999,
+      "mark_price_usd": 370.72557554,
+      "unrealized_pnl_usd": -190.05234606,
+      "delta": 0.063609,
       "strategy": "CONVEXITYLONG"
     },
     {
@@ -66,9 +66,9 @@
       "direction": "buy",
       "initial_margin": 0.0,
       "average_price": 1333.0,
-      "mark_price_usd": 1350.5135311,
-      "unrealized_pnl_usd": 5.5591707585,
-      "delta": -0.125796,
+      "mark_price_usd": 1348.30815255,
+      "unrealized_pnl_usd": 1.9612318875,
+      "delta": -0.125745,
       "strategy": "CONVEXITYLONG"
     },
     {
@@ -78,9 +78,9 @@
       "direction": "buy",
       "initial_margin": 0.0,
       "average_price": 1165.0,
-      "mark_price_usd": 642.05557751,
-      "unrealized_pnl_usd": -112.613024874,
-      "delta": 0.1225665,
+      "mark_price_usd": 643.13591339,
+      "unrealized_pnl_usd": -109.1890543128,
+      "delta": 0.12275339999999998,
       "strategy": "CONVEXITYLONG"
     },
     {
@@ -90,9 +90,9 @@
       "direction": "buy",
       "initial_margin": 0.0,
       "average_price": 1035.0,
-      "mark_price_usd": 945.98290436,
-      "unrealized_pnl_usd": -15.1670956899,
-      "delta": -0.152754,
+      "mark_price_usd": 944.09067727,
+      "unrealized_pnl_usd": -19.4864181981,
+      "delta": -0.1526175,
       "strategy": "CONVEXITYLONG"
     },
     {
@@ -102,9 +102,9 @@
       "direction": "buy",
       "initial_margin": 0.0,
       "average_price": 2000.0,
-      "mark_price_usd": 1597.98625506,
-      "unrealized_pnl_usd": -49.781814492,
-      "delta": 0.0742572,
+      "mark_price_usd": 1601.90555775,
+      "unrealized_pnl_usd": -47.8622420616,
+      "delta": 0.07432799999999999,
       "strategy": "CONVEXITYLONG"
     },
     {
@@ -114,9 +114,9 @@
       "direction": "buy",
       "initial_margin": 0.0,
       "average_price": 1700.0,
-      "mark_price_usd": 1801.72454615,
-      "unrealized_pnl_usd": 13.9398024432,
-      "delta": -0.07907879999999999,
+      "mark_price_usd": 1798.20742873,
+      "unrealized_pnl_usd": 11.8150928664,
+      "delta": -0.079008,
       "strategy": "CONVEXITYLONG"
     },
     {
@@ -126,9 +126,9 @@
       "direction": "buy",
       "initial_margin": 0.0,
       "average_price": 1495.0,
-      "mark_price_usd": 1025.60144626,
-      "unrealized_pnl_usd": -67.3193845422,
-      "delta": 0.0673736,
+      "mark_price_usd": 1028.15103972,
+      "unrealized_pnl_usd": -65.3555336322,
+      "delta": 0.0674786,
       "strategy": "CONVEXITYLONG"
     }
   ],
@@ -783,20 +783,20 @@
   "book_mtm": {
     "positions": [
       {
-        "signal_id": "reconcile-c2fa9db1-e4cd-4bc0-b396-c4ec32812c49",
+        "signal_id": "reconcile-a4a4c179-3123-4cce-8018-4570f260ad00",
         "strategy": "CONVEXITYLONG",
         "direction": "CALL",
         "instrument": "BTCUSD-14AUG26-63000-C",
         "qty_contracts": 0.14,
         "entry_usd_per_contract": 1630.0,
-        "mark_usd_per_contract": 975.96595248,
-        "unrealized_usd": -91.5647666528,
+        "mark_usd_per_contract": 974.88767524,
+        "unrealized_usd": -91.7157254664,
         "mark_source": "live_quote",
         "note": null,
-        "unrealized_usd_per_contract": -654.03404752
+        "unrealized_usd_per_contract": -655.11232476
       },
       {
-        "signal_id": "reconcile-a31e82f4-a8ce-47ba-9e46-b64d7265ea48",
+        "signal_id": "reconcile-29c0cb81-8518-42a7-9509-514e0166e8d7",
         "strategy": "CONVEXITYLONG",
         "direction": "PUT",
         "instrument": "BTCUSD-14AUG26-64000-P",
@@ -809,7 +809,7 @@
         "unrealized_usd_per_contract": -886.0
       },
       {
-        "signal_id": "reconcile-93f769e4-e051-4c24-9773-1d6e0ac55294",
+        "signal_id": "reconcile-15988a1a-a49e-45c8-99a4-6ab25b495170",
         "strategy": "CONVEXITYLONG",
         "direction": "CALL",
         "instrument": "BTCUSD-14AUG26-64000-C",
@@ -822,20 +822,20 @@
         "unrealized_usd_per_contract": -1265.0
       },
       {
-        "signal_id": "reconcile-6cb1fc6c-26d7-42d5-9a0e-1a7eff6ce33c",
+        "signal_id": "reconcile-b1bb4737-dae2-484f-b057-deafab5a341f",
         "strategy": "CONVEXITYLONG",
         "direction": "PUT",
         "instrument": "BTCUSD-14AUG26-65000-P",
         "qty_contracts": 0.15,
         "entry_usd_per_contract": 1333.0,
-        "mark_usd_per_contract": 1350.8130765,
-        "unrealized_usd": 2.671961475000012,
+        "mark_usd_per_contract": 1351.90147021,
+        "unrealized_usd": 2.8352205315000103,
         "mark_source": "live_quote",
         "note": null,
-        "unrealized_usd_per_contract": 17.81307650000008
+        "unrealized_usd_per_contract": 18.90147021000007
       },
       {
-        "signal_id": "reconcile-644ca3d7-5514-4faf-a624-96d6aaf82c2b",
+        "signal_id": "reconcile-3eae6c9a-1225-4c37-91ef-5078cd60eeba",
         "strategy": "CONVEXITYLONG",
         "direction": "CALL",
         "instrument": "BTCUSD-14AUG26-63500-C",
@@ -848,33 +848,33 @@
         "unrealized_usd_per_contract": -515.0
       },
       {
-        "signal_id": "reconcile-e5f84d0c-31e4-4b5a-802f-6190a1f746c0",
+        "signal_id": "reconcile-9fedc473-2163-4413-97a2-fabcde3b1432",
         "strategy": "CONVEXITYLONG",
         "direction": "PUT",
         "instrument": "BTCUSD-14AUG26-64500-P",
         "qty_contracts": 0.21,
         "entry_usd_per_contract": 1035.0,
-        "mark_usd_per_contract": 946.24062846,
-        "unrealized_usd": -18.639468023399992,
+        "mark_usd_per_contract": 947.44694708,
+        "unrealized_usd": -18.386141113200004,
         "mark_source": "live_quote",
         "note": null,
-        "unrealized_usd_per_contract": -88.75937153999996
+        "unrealized_usd_per_contract": -87.55305292000003
       },
       {
-        "signal_id": "reconcile-317c4ad6-9509-4ef4-84b7-5682e9d8ddf9",
+        "signal_id": "reconcile-006cfe72-ff37-409d-935c-124dc41bf8aa",
         "strategy": "CONVEXITYLONG",
         "direction": "CALL",
         "instrument": "BTCUSD-21AUG26-63000-C",
         "qty_contracts": 0.12,
         "entry_usd_per_contract": 2000.0,
-        "mark_usd_per_contract": 1610.0,
-        "unrealized_usd": -46.8,
+        "mark_usd_per_contract": 1615.0,
+        "unrealized_usd": -46.199999999999996,
         "mark_source": "live_quote",
         "note": null,
-        "unrealized_usd_per_contract": -390.0
+        "unrealized_usd_per_contract": -385.0
       },
       {
-        "signal_id": "reconcile-e392ff90-6265-45cb-8c49-fa6ac31bbaf4",
+        "signal_id": "reconcile-a73e43d0-3dcb-4589-98ff-e504e4063f47",
         "strategy": "CONVEXITYLONG",
         "direction": "PUT",
         "instrument": "BTCUSD-21AUG26-65000-P",
@@ -887,7 +887,7 @@
         "unrealized_usd_per_contract": 50.0
       },
       {
-        "signal_id": "reconcile-8d70573c-486e-4ede-bf5b-07551141f249",
+        "signal_id": "reconcile-eac987b5-1692-4b15-8210-477519c685bb",
         "strategy": "CONVEXITYLONG",
         "direction": "CALL",
         "instrument": "BTCUSD-21AUG26-64000-C",
@@ -902,13 +902,13 @@
     ],
     "open_count": 9,
     "quoted_count": 9,
-    "total_unrealized_usd": -633.27
+    "total_unrealized_usd": -632.41
   },
   "portfolio": {
     "realized_usd": -997.73,
     "realized_close_count": 14,
-    "unrealized_usd": -633.27,
-    "total_usd": -1631.0,
+    "unrealized_usd": -632.41,
+    "total_usd": -1630.14,
     "open_count": 9,
     "open_quoted_count": 9
   },
@@ -918,10 +918,10 @@
     "enabled": true,
     "tp_mult": 1.0,
     "leg": "A",
-    "generated_at_utc": "2026-08-12T09:03:54Z",
+    "generated_at_utc": "2026-08-12T09:05:48Z",
     "legs": [
       {
-        "open_signal_id": "reconcile-a31e82f4-a8ce-47ba-9e46-b64d7265ea48",
+        "open_signal_id": "reconcile-29c0cb81-8518-42a7-9509-514e0166e8d7",
         "instrument": "BTCUSD-14AUG26-64000-P",
         "qty_contracts": 0.14,
         "status": "watching",
@@ -933,31 +933,31 @@
         "triggered": false
       },
       {
-        "open_signal_id": "reconcile-6cb1fc6c-26d7-42d5-9a0e-1a7eff6ce33c",
+        "open_signal_id": "reconcile-b1bb4737-dae2-484f-b057-deafab5a341f",
         "instrument": "BTCUSD-14AUG26-65000-P",
         "qty_contracts": 0.15,
         "status": "watching",
         "entry_premium_usd": 1333.0,
-        "bid_proceeds_usd": 1350.889,
+        "bid_proceeds_usd": 1352.1799,
         "tp_target_gain_usd": 1333.0,
-        "unrealized_gain_usd": 17.889,
-        "progress_pct": 1.3,
+        "unrealized_gain_usd": 19.1799,
+        "progress_pct": 1.4,
         "triggered": false
       },
       {
-        "open_signal_id": "reconcile-e5f84d0c-31e4-4b5a-802f-6190a1f746c0",
+        "open_signal_id": "reconcile-9fedc473-2163-4413-97a2-fabcde3b1432",
         "instrument": "BTCUSD-14AUG26-64500-P",
         "qty_contracts": 0.21,
         "status": "watching",
         "entry_premium_usd": 1035.0,
-        "bid_proceeds_usd": 946.4133,
+        "bid_proceeds_usd": 947.441,
         "tp_target_gain_usd": 1035.0,
-        "unrealized_gain_usd": -88.5867,
+        "unrealized_gain_usd": -87.559,
         "progress_pct": 0.0,
         "triggered": false
       },
       {
-        "open_signal_id": "reconcile-e392ff90-6265-45cb-8c49-fa6ac31bbaf4",
+        "open_signal_id": "reconcile-a73e43d0-3dcb-4589-98ff-e504e4063f47",
         "instrument": "BTCUSD-21AUG26-65000-P",
         "qty_contracts": 0.12,
         "status": "watching",
@@ -974,7 +974,7 @@
     "reason": null
   },
   "expiry_review": {
-    "generated_at_utc": "2026-08-12T09:03:56Z",
+    "generated_at_utc": "2026-08-12T09:05:50Z",
     "as_of_berlin": "2026-08-12",
     "open_count": 9,
     "urgent_count": 6,
@@ -986,8 +986,8 @@
         "expiry_date": "2026-08-14",
         "dte_calendar": 2,
         "entry_usd": 1630.0,
-        "mark_usd": 976.10195435,
-        "unrealized_usd": -93.8565940074,
+        "mark_usd": 978.28753696,
+        "unrealized_usd": -90.9423888128,
         "action": "watch_expiry",
         "recommendation": "Expiry \u22643 Tage \u2014 Restwert vs. Theta beobachten"
       },
@@ -998,8 +998,8 @@
         "expiry_date": "2026-08-14",
         "dte_calendar": 2,
         "entry_usd": 1165.0,
-        "mark_usd": 642.05557751,
-        "unrealized_usd": -112.613024874,
+        "mark_usd": 643.13591339,
+        "unrealized_usd": -109.1890543128,
         "action": "watch_expiry",
         "recommendation": "Expiry \u22643 Tage \u2014 Restwert vs. Theta beobachten"
       },
@@ -1010,8 +1010,8 @@
         "expiry_date": "2026-08-14",
         "dte_calendar": 2,
         "entry_usd": 1640.0,
-        "mark_usd": 370.82711661,
-        "unrealized_usd": -191.8170386535,
+        "mark_usd": 370.72557554,
+        "unrealized_usd": -190.05234606,
         "action": "watch_expiry",
         "recommendation": "Expiry \u22643 Tage \u2014 Restwert vs. Theta beobachten"
       },
@@ -1022,8 +1022,8 @@
         "expiry_date": "2026-08-14",
         "dte_calendar": 2,
         "entry_usd": 1466.0,
-        "mark_usd": 616.75909696,
-        "unrealized_usd": -117.0307578272,
+        "mark_usd": 614.69914009,
+        "unrealized_usd": -119.395817478,
         "action": "watch_expiry",
         "recommendation": "Expiry \u22643 Tage \u2014 Restwert vs. Theta beobachten"
       },
@@ -1034,8 +1034,8 @@
         "expiry_date": "2026-08-14",
         "dte_calendar": 2,
         "entry_usd": 1035.0,
-        "mark_usd": 945.98290436,
-        "unrealized_usd": -15.1670956899,
+        "mark_usd": 944.09067727,
+        "unrealized_usd": -19.4864181981,
         "action": "watch_expiry",
         "recommendation": "Expiry \u22643 Tage \u2014 Restwert vs. Theta beobachten"
       },
@@ -1046,8 +1046,8 @@
         "expiry_date": "2026-08-14",
         "dte_calendar": 2,
         "entry_usd": 1333.0,
-        "mark_usd": 1350.5135311,
-        "unrealized_usd": 5.5591707585,
+        "mark_usd": 1348.30815255,
+        "unrealized_usd": 1.9612318875,
         "action": "watch_expiry",
         "recommendation": "Expiry \u22643 Tage \u2014 Restwert vs. Theta beobachten"
       },
@@ -1058,8 +1058,8 @@
         "expiry_date": "2026-08-21",
         "dte_calendar": 9,
         "entry_usd": 2000.0,
-        "mark_usd": 1597.98625506,
-        "unrealized_usd": -49.781814492,
+        "mark_usd": 1601.90555775,
+        "unrealized_usd": -47.8622420616,
         "action": "hold",
         "recommendation": "Halten"
       },
@@ -1070,8 +1070,8 @@
         "expiry_date": "2026-08-21",
         "dte_calendar": 9,
         "entry_usd": 1495.0,
-        "mark_usd": 1025.60144626,
-        "unrealized_usd": -67.3193845422,
+        "mark_usd": 1028.15103972,
+        "unrealized_usd": -65.3555336322,
         "action": "hold",
         "recommendation": "Halten"
       },
@@ -1082,8 +1082,8 @@
         "expiry_date": "2026-08-21",
         "dte_calendar": 9,
         "entry_usd": 1700.0,
-        "mark_usd": 1801.72454615,
-        "unrealized_usd": 13.9398024432,
+        "mark_usd": 1798.20742873,
+        "unrealized_usd": 11.8150928664,
         "action": "tp_watch",
         "recommendation": "Im Plus \u2014 TP-Monitor / Gewinnmitnahme"
       }
@@ -1117,25 +1117,25 @@
     "limit_btc": 2.5,
     "headroom_long_btc": 2.5,
     "headroom_short_btc": 2.5,
-    "equity_usd": 446040.45053333,
+    "equity_usd": 446040.35487247,
     "tier_equity_usd": 500000.0,
     "base_limit_btc": 2.5,
     "base_equity_usd": 500000.0,
     "scale_enabled": true,
     "enforce": true,
-    "options_exchange_btc": -0.009153,
+    "options_exchange_btc": -0.008224,
     "utilization_pct": 0.0
   },
   "kpis": {
-    "equity_usd": 446040.47098032,
-    "margin_utilization": 0.0011161031651362526,
-    "available_usd": 445542.76659386,
+    "equity_usd": 446040.38318388,
+    "margin_utilization": 0.0011157726442110774,
+    "available_usd": 445542.70327158,
     "open_legs_exchange": 9,
     "open_legs_book": 9,
     "pending_orders": 0,
     "trades_shown": 43,
-    "exchange_unrealized_usd": -628.09,
-    "book_unrealized_usd": -633.7,
+    "exchange_unrealized_usd": -628.51,
+    "book_unrealized_usd": -633.92,
     "journal_realized_usd": -997.73,
     "tp_open_legs": 4,
     "tp_triggered": 0,
